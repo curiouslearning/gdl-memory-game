@@ -1,0 +1,14 @@
+schema_version: '1.0'
+catalogs:
+- id: curiouslearning
+  url: https://raw.githubusercontent.com/curiouslearning/speckit-extensions/main/bundles/catalog.json
+  priority: 10
+  install_policy: install-allowed
+- id: default
+  url: builtin://default
+  priority: 20
+  install_policy: install-allowed
+- id: community
+  url: builtin://community
+  priority: 30
+  install_policy: discovery-only

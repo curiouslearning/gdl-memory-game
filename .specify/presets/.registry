@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "presets": {
+    "cl-sdad": {
+      "version": "0.1.0",
+      "source": {
+        "kind": "catalog",
+        "catalog": "curiouslearning"
+      },
+      "manifest_hash": "sha256:6942aa9531e0cd992a5eff4b49d18c96ff21a7455fd00009ce2a8ee852f5650f",
+      "enabled": true,
+      "priority": 5,
+      "registered_commands": {},
+      "registered_skills": {},
+      "installed_at": "2026-12-19T16:17:22.112056+00:00"
+    }
+  }
+}

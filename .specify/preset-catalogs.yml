@@ -1,0 +1,16 @@
+catalogs:
+- name: curiouslearning
+  url: https://raw.githubusercontent.com/curiouslearning/speckit-extensions/main/presets/catalog.json
+  priority: 10
+  install_allowed: true
+  description: ''
+- name: default
+  url: https://raw.githubusercontent.com/github/spec-kit/main/presets/catalog.json
+  priority: 20
+  install_allowed: true
+  description: Built-in catalog of installable presets
+- name: community
+  url: https://raw.githubusercontent.com/github/spec-kit/main/presets/catalog.community.json
+  priority: 30
+  install_allowed: false
+  description: Community-contributed presets (discovery only)

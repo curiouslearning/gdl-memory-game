@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "initialised": "2026-12-19",
+  "track": "new",
+  "templates": {
+    "REVIEW.md": "0.1.4",
+    ".claude/claude-security-guidance.md": "0.1.4",
+    ".claude/security-false-positives.md": "0.1.4",
+    ".claude/security-patterns.json": "0.1.4",
+    ".claude/omc.jsonc": "0.1.4",
+    "docs/specs/PRD.md": "0.1.4",
+    "docs/specs/DEVSPEC.md": "0.1.4",
+    "docs/specs/UISPEC.md": "0.1.4",
+    "docs/specs/TESTSPEC.md": "0.1.4",
+    "CLAUDE.md#cl-block": "0.1.4",
+    ".claude/settings.json": "0.1.4"
+  },
+  "components": {
+    "speckit": "1.5.1.dev0",
+    "bundle:cl-cycle": "0.1.0",
+    "preset:cl-sdad": "0.1.0",
+    "extension:cl-sdad": "0.1.0",
+    "extension:cl-omc": "0.1.0",
+    "extension:git": "1.0.11",
+    "plugin:cl-scaffold": "0.1.4",
+    "plugin:cl-sdad": "0.1.0",
+    "plugin:cl-omc": "0.1.1",
+    "plugin:cl-review": "0.2.0",
+    "oh-my-claudecode": "5.8.10"
+  }
+}

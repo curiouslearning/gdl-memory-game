@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "extensions": {
+    "cl-sdad": {
+      "version": "0.1.0",
+      "source": {
+        "kind": "catalog",
+        "catalog": "curiouslearning"
+      },
+      "manifest_hash": "sha256:bde2f2316eef68dc9ff1482cafe87dbd7bbec542705e3b7503357204e9a10c9c",
+      "enabled": true,
+      "priority": 10,
+      "registered_commands": {
+        "claude": [
+          "speckit.cl-sdad.check",
+          "speckit.cl-sdad.trace",
+          "speckit.cl-sdad.impact",
+          "speckit.cl-sdad.test-map"
+        ]
+      },
+      "registered_skills": [],
+      "installed_at": "2026-12-19T16:17:20.647791+00:00"
+    },
+    "cl-omc": {
+      "version": "0.1.0",
+      "source": {
+        "kind": "catalog",
+        "catalog": "curiouslearning"
+      },
+      "manifest_hash": "sha256:b704cc602d179fa81367552a08be06d09f2a58ed5f05dd0df6b15368057e4839",
+      "enabled": true,
+      "priority": 10,
+      "registered_commands": {
+        "claude": [
+          "speckit.cl-omc.prepare"
+        ]
+      },
+      "registered_skills": [],
+      "installed_at": "2026-12-19T16:17:21.349781+00:00"
+    },
+    "git": {
+      "version": "1.0.11",
+      "source": "local",
+      "manifest_hash": "sha256:0595da122cd95c9947ad2f35adc02e7d26b0871f4af4f672441b7ccc6742b092",
+      "enabled": true,
+      "priority": 10,
+      "registered_commands": {
+        "claude": [
+          "speckit.git.feature",
+          "speckit.git.validate",
+          "speckit.git.remote",
+          "speckit.git.initialize",
+          "speckit.git.commit"
+        ]
+      },
+      "registered_skills": [],
+      "installed_at": "2026-12-19T16:17:21.414458+00:00"
+    }
+  }
+}

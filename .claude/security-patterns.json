@@ -1,0 +1,32 @@
+{
+  "patterns": [
+    {
+      "rule_name": "hardcoded_secret_prefix",
+      "substrings": ["sk_live_", "sk-ant-", "AKIA", "AIza", "-----BEGIN PRIVATE KEY-----", "-----BEGIN RSA PRIVATE KEY-----", "\"private_key_id\""],
+      "reminder": "Looks like a hard-coded credential. Load it from the secret manager or an environment variable, and never ship it in client code."
+    },
+    {
+      "rule_name": "third_party_tracking_sdk",
+      "regex": "(appsflyer|adjust-sdk|com\\.adjust|branch\\.io|react-native-branch|facebook-sdk|fbevents|doubleclick|googlesyndication|google-mobile-ads|admob|mixpanel|amplitude|segment\\.io|hotjar|fullstory)",
+      "exclude_paths": ["**/*.md", "**/.claude/**"],
+      "reminder": "Third-party advertising or tracking SDKs are not allowed in child-facing apps (constitution Principle VI). Justify it in the plan or remove it."
+    },
+    {
+      "rule_name": "child_pii_field",
+      "regex": "\\b(date_?of_?birth|birth_?date|dob|home_?address|phone_?number|parent_?email|child_?name|full_?name|latitude|longitude|advertising_?id|idfa|gaid)\\b",
+      "exclude_paths": ["**/*.md", "**/.claude/**"],
+      "reminder": "Personal-data field. Confirm the spec justifies collecting it, that it is never logged or sent to analytics, and that it has a retention limit."
+    },
+    {
+      "rule_name": "plain_http_url",
+      "regex": "[\"'`]http://(?!localhost|127\\.0\\.0\\.1|0\\.0\\.0\\.0|10\\.0\\.2\\.2)",
+      "exclude_paths": ["**/*.md", "**/*.test.*", "**/*.spec.*", "**/__tests__/**"],
+      "reminder": "Plain HTTP URL. Use HTTPS outside local development."
+    },
+    {
+      "rule_name": "cors_wildcard",
+      "regex": "(Access-Control-Allow-Origin[\"']?\\s*[:,]\\s*[\"']\\*|origin\\s*:\\s*[\"']\\*[\"']|origin\\s*:\\s*true)",
+      "reminder": "Wildcard or reflected CORS origin. Use an explicit allowlist, especially when credentials are sent."
+    }
+  ]
+}

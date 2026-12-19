@@ -1,0 +1,24 @@
+{
+  "extraKnownMarketplaces": {
+    "curiouslearning": {
+      "source": {
+        "source": "github",
+        "repo": "curiouslearning/claude-plugins"
+      }
+    },
+    "omc": {
+      "source": {
+        "source": "github",
+        "repo": "Yeachan-Heo/oh-my-claudecode"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "cl-scaffold@curiouslearning": true,
+    "cl-sdad@curiouslearning": true,
+    "cl-omc@curiouslearning": true,
+    "cl-review@curiouslearning": true,
+    "oh-my-claudecode@omc": true,
+    "security-guidance@claude-plugins-official": true
+  }
+}

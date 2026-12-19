@@ -1,0 +1,8 @@
+{
+  // Written by /cl-scaffold:init (Curious Learning dev cycle).
+  // Spec Kit plans features here, so OMC's own planning modes must not start from a word in a prompt.
+  // "ralph" (keep going until done) stays on. Typed slash commands are covered by the cl-omc guard hook.
+  "keywordDetector": {
+    "disabled": ["autopilot", "ralplan"]
+  }
+}
